@@ -1,0 +1,24 @@
+Maly samolot (20 jednostek) wyladowal na pasie 1.
+Duzy samolot (58 jednostek) wyladowal na pasie 1.
+Maly samolot (30 jednostek) wyladowal na pasie 1.
+Maly samolot (24 jednostek) wyladowal na pasie 1.
+Maly samolot (24 jednostek) odlatuje z pasa 1.
+Maly samolot (30 jednostek) odlatuje z pasa 1.
+Sredni samolot (42 jednostek) wyladowal na pasie 1.
+Maly samolot (21 jednostek) wyladowal na pasie 2.
+Prace techniczne na pasie! Pas 2 zablokowany na 3 tur(y).
+Sredni samolot (50 jednostek) wyladowal na pasie 3.
+Maly samolot (16 jednostek) wyladowal na pasie 3.
+Duzy samolot (69 jednostek) wyladowal na pasie 2.
+Prace techniczne na pasie! Pas 1 zablokowany na 4 tur(y).
+Prace techniczne na pasie! Pas 1 zablokowany na 4 tur(y).
+Sredni samolot (42 jednostek) odlatuje z pasa 1.
+Duzy samolot (69 jednostek) odlatuje z pasa 2.
+Maly samolot (16 jednostek) odlatuje z pasa 3.
+Sredni samolot (42 jednostek) odlatuje z pasa 1.
+Maly samolot (21 jednostek) odlatuje z pasa 2.
+Sredni samolot (50 jednostek) odlatuje z pasa 3.
+Prace techniczne na pasie! Pas 5 zablokowany na 2 tur(y).
+Sredni samolot (42 jednostek) odlatuje z pasa 1.
+Maly samolot (29 jednostek) wyladowal na pasie 1.
+Sredni samolot (43 jednostek) wyladowal na pasie 2.

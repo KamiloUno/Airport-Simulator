@@ -1,0 +1,5 @@
+Liczba pasow: 5
+Wielkosc pasow: 500
+Wystepowanie eventow: 1
+Dlugosc symulacji: 30
+
